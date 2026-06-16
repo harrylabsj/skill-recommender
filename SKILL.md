@@ -1,8 +1,7 @@
 ---
 name: skill-recommender
-description: Find, filter, cluster, and recommend similar OpenClaw skills by intent, function, or use case. Use when the user wants to find同类 skill、比较多个相近 skill、判断哪个 skill 更适合当前任务、给出技能推荐清单、避免重复开发、或梳理已有 skill 版图。
+description: "Agent skill recommender. Input a user need, task description, or existing skill list; output best matching skills, install rationale, duplicate/merge candidates, and gaps for new skill briefs. Runtime-neutral and not tied to one agent platform."
 ---
-
 # Skill Recommender
 
 Use this skill to recommend the best matching skills from an existing skill collection.
